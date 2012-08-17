@@ -1,0 +1,1 @@
+The Egit GitHub Mylyn connector finally works with Eclipse 4 so I have started using the issues repository here on GitHub. There are still a great many 'TODO:' lines in the code that need to be migrated to issues but all of the known issues for 0.8 have been moved up. Others will take a back seat to the 0.8 bug hunt.
