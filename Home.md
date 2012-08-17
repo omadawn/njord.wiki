@@ -9,3 +9,5 @@ This is the full Eclipse project. If you are using a different IDE my apologies 
 Njord is my first venture into Swing as well as a number of other things. Unfortunately it has quite a number of artifacts from me learning. There are places where I do the exact same thing three different ways or do the same thing in multiple places. The current state of the tool all of what I consider to be the minimum feature set is now working and version 0.8 is slated to be entirely a bug hunt to clean up these artifacts and get rid of a number of bugs related to hasty or inexperienced coding.
 
 If you are using Eclipse see [Eclipse GitHub Integration](https://github.com/omadawn/njord/wiki/Eclipse-Github-Integration).
+
+Njord is copywrite 2012 Aaron Forster. It is free to use but not ready to distribute.
