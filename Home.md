@@ -10,4 +10,4 @@ Njord is my first venture into Swing as well as a number of other things. Unfort
 
 If you are using Eclipse see [Eclipse GitHub Integration](https://github.com/omadawn/njord/wiki/Eclipse-Github-Integration).
 
-Njord is copywrite 2012 Aaron Forster. It is free to use but not ready to distribute.
+Njord is copyright 2012 Aaron Forster. It is free to use but not ready to distribute. All reference libraries are property of their respective owners.
