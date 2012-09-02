@@ -12,9 +12,7 @@ If you are using Eclipse see [Eclipse GitHub Integration](https://github.com/oma
 
 
 ### Status:
-Njord 0.8 is ~%47 complete according to my Mile Stone in the issues tracker.
-
-0.8 is a major bug hunt. I am working on resolving all of the major bugs and usability issues which make it a bit un-usable. Once I have those taken care of then I will be more willing to send it out to other people for testing and identifying of less obvious issues.
+I'm calling 0.8 complete and starting on 0.9. 0.8 achieved what I consider the minimum functionality for an iRules editor. 0.9 is going to target improving stability even more and improving the UI a bit. 0.9 will be the first "release" that I give out generally and 1.0 will target adding a few nicer features to 0.9's stable baseline.
 
 
 
