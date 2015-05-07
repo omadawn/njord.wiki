@@ -16,4 +16,4 @@ I'm calling 0.8 complete and starting on 0.9. 0.8 achieved what I consider the m
 
 
 
-Njord is copyright 2012 Aaron Forster. It is free to use but not ready to distribute. All reference libraries are property of their respective owners.
+Njord is copyright 2012-2015 Aaron Forster. It is free to use but not ready to distribute. All reference libraries are property of their respective owners.
